@@ -25,8 +25,7 @@ class Library {
       print("Erreur : La capacité doit être > 0.");
     }
   }
-
-  // Méthodes demandées dans l'exercice
+// Méthodes pour ajouter les livres
   void addBook(String title) {
     if (!isFull) {
       _books.add(title);
@@ -36,6 +35,7 @@ class Library {
     }
   }
 
+//methode pour supprimer les livres
   void removeBook(String title) {
     if (_books.contains(title)) {
       _books.remove(title);
@@ -45,6 +45,7 @@ class Library {
     }
   }
 
+//methode pour lister les livres
   void listBooks() {
     print("\n--- Liste des livres ---");
     if (_books.isEmpty) {
